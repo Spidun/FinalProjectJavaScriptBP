@@ -9,4 +9,4 @@ app.use(require('./Routes/Static'))
 app.use('/api/v1/menu', require('./api/v1/menu'))
 app.use('/api/v1/events', require('./api/v1/events'))
 
-app.listen(port, () => console.log(`Listening on port: ${port}`))
+app.listen(port, () => console.log(`Server is running on http://localhost:${port}`))
